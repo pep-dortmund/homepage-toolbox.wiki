@@ -1,0 +1,10 @@
+# macOS
+## integrated Terminal in VSCode uses wrong python installation
+* https://superuser.com/questions/1422185/visual-studio-code-integrated-terminal-path-different-than-normal-terminal
+Add
+```
+"terminal.integrated.env.osx": {
+        "PATH": ""
+}
+```
+to the settings.json and restart VSCode.
