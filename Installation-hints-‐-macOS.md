@@ -9,3 +9,5 @@ Add
 }
 ```
 to the settings.json and restart VSCode.
+
+Some older macs had an alias linking `python` to `/bin/python3` in `~/.zshrc`.
