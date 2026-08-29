@@ -1,5 +1,5 @@
 # macOS
-## integrated Terminal in VSCode uses wrong python installation (#259)
+## integrated Terminal in VSCode uses wrong python installation ([#259](https://github.com/pep-dortmund/homepage-toolbox/issues/259))
 * https://superuser.com/questions/1422185/visual-studio-code-integrated-terminal-path-different-than-normal-terminal
 
 Add
